@@ -1,0 +1,36 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+*.__pycache__/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Python dist
+*.egg-info/
+dist/
+build/
+eggs/
+
+# ChromaDB data
+chromadb_data/
+*.db
+.sqlite
+.sqlite3
+
+# Herme plugin config
+config.yaml
+plugins/

@@ -1,0 +1,5 @@
+name: chromadb
+version: 1.0.0
+description: "ChromaDB vector memory — semantic search and persistent memory via a ChromaDB v2 instance."
+hooks:
+  - on_session_end
